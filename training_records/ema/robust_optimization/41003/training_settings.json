@@ -1,0 +1,47 @@
+{
+  "method": "mappo_ros",
+  "algorithm": "MAPPO_ROS",
+  "scene": "ema",
+  "seed": 41003,
+  "spec": {
+    "dual": false,
+    "rcsc": false,
+    "certified": false,
+    "rematch": true,
+    "energy": false
+  },
+  "training_rematch": false,
+  "evaluation_rematch": true,
+  "train_days": 40,
+  "train_steps": 28800,
+  "log_block_steps": 10,
+  "evaluation_windows": [
+    92001,
+    92002,
+    92003,
+    92004,
+    92005,
+    92006,
+    92007
+  ],
+  "evaluation_episodes": [
+    40
+  ],
+  "fleet_size": 80,
+  "stations": 12,
+  "initialization_sha256": "e9b00d3991dae3fdb07189de355433c9282f08b7449ac430150c4f99c5b60623",
+  "code_manifest_sha256": "d895b40e890ba97829f59ad750fcea35d843a796f4eddc0258625dca1208fc34",
+  "launcher_manifest_sha256": "a8fb0b375cb3fdcf731280f4861e4ed66e11f70b065be97698460f19bc42f929",
+  "config_sha256": "e3409676eaf28b18033cc981732e294fdfda9f4927cb95c3682c9d64c1d01519",
+  "parameter_sha256": "29ec68b554b0868b1ff1b006534cd30d59f8b10a6e69a44c0133627a4b6236bc",
+  "continuation_profile_sha256": "6716346db27503104c8872a1dcb72de887cda2dd4ab371ff4ac23cf812e9cee3",
+  "model_identity_sha256": "564e7e4d441580c6610d1382fbd7d27975d8b51d5bcb06098059447a8bb9a1a5",
+  "continuation_profile_training_seed": 41002,
+  "input_configuration_sha256": "33bf9fdbe7837a622143812fde466b419de38f9309c2057d8fe86839154a983b",
+  "training_config_sha256": "b85b8ee631da57d78413d1b6d62be3db15fa34a39ca7c34520c2378d79022fed",
+  "evaluation_config_sha256": "d58a15556dd141d2cb4dcde309cde9edcc908f35f5955bb29a6b87ab1938ac47",
+  "physical_DEB": false,
+  "certified_admission": false,
+  "frozen_input_root": "/home/xyk/CRM/e19-ema-x2-retrain-v1/ema",
+  "tlc_manifest_sha256": "2959a66018f1ef3a7c4c8f44bc6380b67f03ad1521c47eaf836361596b220a32"
+}

@@ -1,0 +1,2 @@
+weights/** filter=lfs diff=lfs merge=lfs -text
+data/inputs/** filter=lfs diff=lfs merge=lfs -text

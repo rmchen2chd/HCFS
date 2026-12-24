@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "method": "split_conformal_one_sided_ratio",
+  "quantile": 0.95,
+  "rate_kwh_per_km": 0.1999977983178778,
+  "upper_multiplier": 1.0150265414414021,
+  "calibration_rank": 3326,
+  "fit_count": 2000,
+  "calibration": {
+    "count": 3500,
+    "exceedance_count": 174,
+    "empirical_coverage": 0.9502857142857143,
+    "total_excess_kwh": 0.20829972504737765
+  },
+  "test": {
+    "count": 7000,
+    "exceedance_count": 314,
+    "empirical_coverage": 0.9551428571428572,
+    "total_excess_kwh": 0.3788929851690522
+  },
+  "source_csv_sha256": "dae9d6fe0412fa145d48c44bfa2d27f1b5b25af773bbf3a7223f25d803f72f54",
+  "f2a5_provenance": {
+    "candidate": "P1_fixed_no_refit",
+    "source_selection_sha256": "bdfd38da08c88031c667428006281ab0a386cad6681b13995a5422707e4ff5e8",
+    "historical_test_csv_sha256": "41e73dcd76fe84372e8b238b9e46745f7b6d5eabcc5bbabb83441b6e29650a47",
+    "historical_test_already_seen": true,
+    "current_f2a5_holdout_not_used": true
+  }
+}

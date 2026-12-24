@@ -1,0 +1,43 @@
+{
+  "method": "mappo_ros",
+  "algorithm": "MAPPO_ROS",
+  "scene": "sioux",
+  "seed": 41002,
+  "spec": {
+    "dual": false,
+    "rcsc": false,
+    "certified": false,
+    "rematch": true,
+    "energy": false
+  },
+  "training_rematch": false,
+  "evaluation_rematch": true,
+  "train_days": 40,
+  "train_steps": 28800,
+  "log_block_steps": 10,
+  "evaluation_windows": [
+    92001,
+    92002,
+    92003,
+    92004,
+    92005,
+    92006,
+    92007
+  ],
+  "evaluation_episodes": [
+    40
+  ],
+  "fleet_size": 30,
+  "initialization_sha256": "b7b5f1acf3384bb6fa6afbe1c348b44dc80d2c4a8b44f48f2d3222a4f9abc243",
+  "code_manifest_sha256": "d895b40e890ba97829f59ad750fcea35d843a796f4eddc0258625dca1208fc34",
+  "legacy_code_sha256": "1938d30ea149b681fad18dd70b0b1313991af23d559c133883a83f29daa0cada",
+  "config_sha256": "e3409676eaf28b18033cc981732e294fdfda9f4927cb95c3682c9d64c1d01519",
+  "parameter_sha256": "ad92df72afec5be1e2d9da423ce441e02d9b34646041a385594cd553bc2cb3eb",
+  "continuation_profile_sha256": "1c4ecbe28f4d0ed77bd6764aafb52bb2bfc4aa38cec6e66f458d512d8eb53e74",
+  "training_config_sha256": "b85b8ee631da57d78413d1b6d62be3db15fa34a39ca7c34520c2378d79022fed",
+  "evaluation_config_sha256": "d58a15556dd141d2cb4dcde309cde9edcc908f35f5955bb29a6b87ab1938ac47",
+  "physical_DEB": false,
+  "certified_admission": false,
+  "frozen_input_root": "/home/xyk/CRM/e19-sioux-x2-retrain-v1",
+  "tlc_manifest_sha256": "327effe6e1d7b53cfa5e9d78302640e8813e92aff3e3a5af4a367885eb4976e4"
+}
