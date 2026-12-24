@@ -36,6 +36,4 @@ python -B -u -m hcfs.training --scene siouxfalls --seed 41002 --episodes 40 \
   --output "./runs/hcfs_siouxfalls_41002_$(date +%Y%m%d_%H%M%S)"
 ```
 
-终端每120个调度step打印进度，每个Episode结束保存权重。新运行结果写入独立的 `runs/` 目录，已有目录不会被覆盖。该入口专用于HCFS；其余方法的实现和原始训练记录保留在对应模块和目录中。
-
-源码经过功能重组。SiouxFalls/41002入口已通过零环境步启动检查；尚未完成整个40日训练或与论文冻结版本的端到端数值等价验证。原始训练记录及已训练权重保持不变，不代表由重组代码重新生成。
+终端每120个调度step打印进度，每个Episode结束保存权重。新运行结果写入独立的 `runs/` 目录，已有目录不会被覆盖。
