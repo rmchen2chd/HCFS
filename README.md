@@ -1,39 +1,39 @@
 # Hierarchical Coarse-to-Fine Scheduling (HCFS)
 
-SAEV 分层粗细粒度调度的主要实现、训练记录及实验资源。
+Main implementation, training records, and experimental resources for SAEV hierarchical coarse-to-fine scheduling.
 
-## 目录
+## Directory Structure
 
-- `hcfs/`：环境、MAPPO学习变体、RCSC、充电控制、传统基线、CCF-Basic、ROS及训练组件。
-- `training_records/`：三场景、11种学习方法、三个种子的99组原始训练记录。
-- `weights/`：每组对应的第0日初始化权重和第40日最终权重，共198份。
-- `data/networks/`：道路网络和能耗校准参数。
-- `data/inputs/`：三场景正式×2冻结输入，包含训练和七日测试输入。
+- `hcfs/`：Environments, MAPPO learning variants, RCSC, charging control, traditional baselines, CCF-Basic, ROS, and training components.
+- `training_records/`：99 sets of raw training records covering three scenarios, 11 learning methods, and three seeds.
+- `weights/`：The day-0 initialization weights and day-40 final weights corresponding to each set, 198 files in total.
+- `data/networks/`：Road networks and energy consumption calibration parameters.
+- `data/inputs/`：Frozen inputs for the three formal scenarios ×2, including training and seven-day test inputs.
 
-输入是经过处理的需求、OD、车辆初态和能耗随机流，并非纽约TLC原始记录。训练记录和权重按场景、方法、种子分类。
+The inputs are processed demand, OD, vehicle initial states, and energy consumption random streams, not raw New York TLC records. Training records and weights are categorized by scenario, method, and seed.
 
-## 获取大文件
+## Obtaining Large Files
 
-权重和冻结输入使用Git LFS管理。克隆仓库时需安装Git LFS并执行：
+Weights and frozen inputs are managed using Git LFS. When cloning the repository, install Git LFS and run:
 
 ```bash
 git lfs install
 git lfs pull
 ```
 
-## HCFS训练示例
+## HCFS Training Example
 
-在项目根目录、MASAV环境下执行。启动检查只加载资源和模型，不推进环境或更新模型：
+Execute in the project root directory under the MASAV environment. The startup check only loads resources and models, without advancing the environment or updating the model:
 
 ```bash
 python -B -u -m hcfs.training --scene siouxfalls --seed 41002 --check
 ```
 
-开启40个Episode的HCFS训练：
+Start 40-episode HCFS training:
 
 ```bash
 python -B -u -m hcfs.training --scene siouxfalls --seed 41002 --episodes 40 \
   --output "./runs/hcfs_siouxfalls_41002_$(date +%Y%m%d_%H%M%S)"
 ```
 
-终端每120个调度step打印进度，每个Episode结束保存权重。新运行结果写入独立的 `runs/` 目录，已有目录不会被覆盖。
+The terminal prints progress every 120 scheduling steps, and weights are saved at the end of each episode. New run results are written to a separate runs/ directory, and existing directories will not be overwritten.
