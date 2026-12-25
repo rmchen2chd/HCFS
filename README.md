@@ -1,4 +1,4 @@
-# HCFS
+# Hierarchical Coarse-to-Fine Scheduling (HCFS)
 
 SAEV 分层粗细粒度调度的主要实现、训练记录及实验资源。
 
